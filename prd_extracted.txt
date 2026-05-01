@@ -1,0 +1,23 @@
+﻿
+Sports Intelligence Bot PRD
+1. Product Overview
+AI-powered sports intelligence bot providing actionable insights for cricket and football users, focusing on fantasy sports decisions and predictions.
+2. Target Users
+Primary: Fantasy sports players (Dream11 users)Secondary: Sports enthusiasts and bettors
+3. Core Features
+- Live match data- AI-generated predictions- Fantasy team suggestions- Player performance insights- Daily picks
+4. Unique Value Proposition
+Decision-focused insights with explanations, not just stats.
+5. User Flow
+User interacts via Telegram bot → Backend fetches API data → AI processes insights → Response delivered.
+6. Tech Stack
+Backend: .NET CoreFrontend: Telegram BotDatabase: PostgreSQLCache: RedisAI: OpenAI API
+7. API Integrations
+Cricket: CricAPIFootball: API-Football
+8. Monetization
+Freemium modelPaid features: premium picks, predictions, fantasy teams
+9. KPIs
+User growthRetentionConversion to paid users
+10. Roadmap
+MVP: Telegram botPhase 2: Web dashboardPhase 3: Mobile app
+
